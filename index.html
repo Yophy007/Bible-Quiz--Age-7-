@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bible Quiz for Kids</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>📖 Bible Quiz for Kids</h1>
+        <div id="quiz">
+            <div id="question"></div>
+            <div id="choices"></div>
+            <div id="reference"></div>
+            <button id="next-btn">Next</button>
+        </div>
+        <div id="result" class="hidden">
+            <h2 id="score"></h2>
+            <button id="play-again-btn">Play Again</button>
+        </div>
+    </div>
+
+    <audio id="correct-sound" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+    <audio id="wrong-sound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+    <audio id="finish-sound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
